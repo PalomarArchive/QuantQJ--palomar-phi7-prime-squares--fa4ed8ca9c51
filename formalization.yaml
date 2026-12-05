@@ -1,0 +1,121 @@
+# yaml-language-server: $schema=https://raw.githubusercontent.com/mathlib-initiative/formalization.yaml/main/schema/formalization.schema.json
+version: "v0.4"
+
+project:
+  name: "Large prime-square divisors of the seventh cyclotomic polynomial: a power-saving bound"
+  description: >-
+    Let Phi_7(x) = x^6 + x^5 + x^4 + x^3 + x^2 + x + 1. For a natural number H let T(H)
+    be the number of pairs (x, p) with H < x <= 2H, p prime, p > H^(5/2 - 1/100000) and
+    p^2 dividing Phi_7(x). The formalization proves that there are a constant C > 0 and
+    H_0 such that T(H) <= C * H^(1 - 1/20000) for all H >= H_0. The theorem has no
+    hypotheses. This is Theorem 1.1 of the author's paper (Zenodo,
+    doi:10.5281/zenodo.24875142), which gives the same proof in ordinary mathematical
+    form.
+  authors:
+    - "James Campbell Ross Stuart Kerr"
+  license: "Apache-2.0"
+  responsible_maintainers:
+    - "James Campbell Ross Stuart Kerr"
+
+classification:
+  arxiv: ["math.NT"]
+  msc2020: ["11N32", "11R18"]
+
+sources:
+  - title: "Large Prime-Square Divisors of the Seventh Cyclotomic Polynomial: A proof with a Lean-checked counting chain"
+    authors:
+      - "James Campbell Ross Stuart Kerr"
+    id: "https://doi.org/10.5281/zenodo.24875142"
+    type: "paper"
+    location: "Theorem 1.1"
+    relationship: "formalizes"
+    author_endorsement: "participated"
+    note: >-
+      The author's own paper, dated 5 December 2026, deposited on Zenodo. It is not a refereed publication. The
+      paper and the Lean proof were developed together; the paper names the Lean
+      theorem CandidateUnconditional.candidatePowerSaving, which is the proof used by
+      Solution.lean.
+
+related_formalizations:
+  - id: "https://github.com/QuantQJ/phi7-prime-squares/tree/b19bc7ee3bcc5e8b5857600cfb4298425ff7be1b"
+    relationship: "adapts"
+    note: >-
+      Source of the proof, by the same author (release v0.3.0). The 95 proof modules of
+      this repository are the import closure of lean-additions/CandidateUnconditional.lean
+      in that repository (directories phi7-lean-artifact and lean-additions), ported to
+      Lean's module system with no change to statements or proofs (PORTING.md).
+
+status:
+  scope: >-
+    One theorem: the bound T(H) <= C * H^(1 - 1/20000) for all sufficiently large H,
+    with unspecified constants C and H_0. No value of C or H_0 is computed. Other
+    exponents, other thresholds for p, and other polynomials are not addressed.
+  sorry_count: 0
+  sorry_in_definitions: 0
+  axioms:
+    - propext
+    - Classical.choice
+    - Quot.sound
+  main_results:
+    - declaration: "Phi7PrimeSquares.large_prime_square_divisors"
+      file: "Solution.lean"
+      sorry_count: 0
+      axioms:
+        - propext
+        - Classical.choice
+        - Quot.sound
+      comparator_config: "comparator.json"
+
+automation:
+  methods:
+    - method: "agent"
+      models: ["OpenAI Codex (model version not recorded)", "Claude (via Claude Code)"]
+      framework: "n/a"
+      tool_setup: "AI coding agents working in a local Lean 4 / Mathlib checkout, directed by the author; the port to Lean's module system and the Challenge/Solution packaging were also done by an AI coding agent"
+      cost:
+        wall_time: "not tracked"
+        spend_usd: "not tracked"
+        hardware: "local machine"
+      prompting_notes: "n/a"
+  spend_usd: "not tracked"
+  notes: >-
+    A mix of human direction and AI agents. The Lean proof was written by AI
+    coding agents and compiled locally. The paper states that its research notes,
+    proof development, computational checks, formalization and manuscript used AI
+    assistance, including OpenAI Codex.
+
+fidelity:
+  divergences: >-
+    The paper defines T(H) for integers H >= 8 and states the theorem with H_0 >= 8.
+    The Lean statement defines the count for every natural H and asks only for some
+    H_0; the two are equivalent, since H_0 may be enlarged. T(H) is written as the sum
+    over x in (H, 2H] of the number of primes p dividing Phi_7(x) with
+    (H : R)^(5/2 - 1/100000) < p and p^2 dividing Phi_7(x); restricting p to the
+    divisors of Phi_7(x) loses nothing because Phi_7(x) > 0 and p^2 divides it. The
+    paper takes x in Z with H < x <= 2H; such x are positive, and Lean takes x in N.
+    Phi_7(x) is defined as the sum of x^i for i < 7 over the natural numbers;
+    Verify.lean proves that its cast to Z is the evaluation of Mathlib's
+    Polynomial.cyclotomic 7 Z. The powers H^(5/2 - 1/100000) and H^(1 - 1/20000) are
+    real powers (Real.rpow) of the cast of H.
+
+review:
+  status: "self-assessed"
+  reviewers:
+    - "none"
+  notes: >-
+    The paper is not refereed, and neither the written proof nor the Lean statement has
+    been reviewed by a third party. Mechanical checks by the author's tools are
+    recorded in verification/: full build, axioms of the theorem, keyword search,
+    check of the port, and comparison of the elaborated Challenge and Solution
+    statements. Comparator was not run locally.
+
+alignment:
+  namespace: "Phi7PrimeSquares"
+  statements:
+    - source: "doi:10.5281/zenodo.24875142, Theorem 1.1"
+      lean: "Phi7PrimeSquares.large_prime_square_divisors"
+      module: "Solution"
+      status: "proved"
+      note: "Same constants 5/2 - 1/100000 and 1 - 1/20000; H_0 is not required to be at least 8; see fidelity.divergences."
+
+acknowledgements: "Mathlib."

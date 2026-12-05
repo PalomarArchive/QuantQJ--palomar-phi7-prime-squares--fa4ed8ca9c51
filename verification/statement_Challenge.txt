@@ -1,0 +1,133 @@
+def Phi7PrimeSquares.phiSeven : (x : Nat) → Nat :=
+fun (x : Nat) =>
+  @Finset.sum.{0, 0} Nat Nat Nat.instAddCommMonoid
+    (Finset.range (@OfNat.ofNat.{0} Nat (nat_lit 7) (instOfNatNat (nat_lit 7)))) fun (i : Nat) =>
+    @HPow.hPow.{0, 0, 0} Nat Nat Nat
+      (@instHPow.{0, 0} Nat Nat (@NPow.toPow.{0} Nat (@Monoid.toNPow.{0} Nat Nat.instMonoid))) x i
+def Phi7PrimeSquares.largePrimes : (H x : Nat) → Finset.{0} Nat :=
+fun (H x : Nat) =>
+  @Finset.filter.{0} Nat
+    (fun (p : Nat) =>
+      And (Nat.Prime p)
+        (And
+          (@LT.lt.{0} Real Real.instLT
+            (@HPow.hPow.{0, 0, 0} Real Real Real (@instHPow.{0, 0} Real Real Real.instPow)
+              (@Nat.cast.{0} Real Real.instNatCast H)
+              (@HSub.hSub.{0, 0, 0} Real Real Real (@instHSub.{0} Real Real.instSub)
+                (@HDiv.hDiv.{0, 0, 0} Real Real Real
+                  (@instHDiv.{0} Real (@DivInvMonoid.toDiv.{0} Real Real.instDivInvMonoid))
+                  (@OfNat.ofNat.{0} Real (nat_lit 5)
+                    (@instOfNatAtLeastTwo.{0} Real (nat_lit 5) Real.instNatCast Phi7PrimeSquares.largePrimes._proof_1))
+                  (@OfNat.ofNat.{0} Real (nat_lit 2)
+                    (@instOfNatAtLeastTwo.{0} Real (nat_lit 2) Real.instNatCast Phi7PrimeSquares.largePrimes._proof_2)))
+                (@HDiv.hDiv.{0, 0, 0} Real Real Real
+                  (@instHDiv.{0} Real (@DivInvMonoid.toDiv.{0} Real Real.instDivInvMonoid))
+                  (@OfNat.ofNat.{0} Real (nat_lit 1) (@One.toOfNat1.{0} Real Real.instOne))
+                  (@OfNat.ofNat.{0} Real (nat_lit 100000)
+                    (@instOfNatAtLeastTwo.{0} Real (nat_lit 100000) Real.instNatCast
+                      Phi7PrimeSquares.largePrimes._proof_3)))))
+            (@Nat.cast.{0} Real Real.instNatCast p))
+          (@Dvd.dvd.{0} Nat Nat.instDvd
+            (@HPow.hPow.{0, 0, 0} Nat Nat Nat
+              (@instHPow.{0, 0} Nat Nat (@NPow.toPow.{0} Nat (@Monoid.toNPow.{0} Nat Nat.instMonoid))) p
+              (@OfNat.ofNat.{0} Nat (nat_lit 2) (instOfNatNat (nat_lit 2))))
+            (Phi7PrimeSquares.phiSeven x))))
+    (fun (a : Nat) =>
+      @instDecidableAnd (Nat.Prime a)
+        (And
+          (@LT.lt.{0} Real Real.instLT
+            (@HPow.hPow.{0, 0, 0} Real Real Real (@instHPow.{0, 0} Real Real Real.instPow)
+              (@Nat.cast.{0} Real Real.instNatCast H)
+              (@HSub.hSub.{0, 0, 0} Real Real Real (@instHSub.{0} Real Real.instSub)
+                (@HDiv.hDiv.{0, 0, 0} Real Real Real
+                  (@instHDiv.{0} Real (@DivInvMonoid.toDiv.{0} Real Real.instDivInvMonoid))
+                  (@OfNat.ofNat.{0} Real (nat_lit 5)
+                    (@instOfNatAtLeastTwo.{0} Real (nat_lit 5) Real.instNatCast Phi7PrimeSquares.largePrimes._proof_1))
+                  (@OfNat.ofNat.{0} Real (nat_lit 2)
+                    (@instOfNatAtLeastTwo.{0} Real (nat_lit 2) Real.instNatCast Phi7PrimeSquares.largePrimes._proof_2)))
+                (@HDiv.hDiv.{0, 0, 0} Real Real Real
+                  (@instHDiv.{0} Real (@DivInvMonoid.toDiv.{0} Real Real.instDivInvMonoid))
+                  (@OfNat.ofNat.{0} Real (nat_lit 1) (@One.toOfNat1.{0} Real Real.instOne))
+                  (@OfNat.ofNat.{0} Real (nat_lit 100000)
+                    (@instOfNatAtLeastTwo.{0} Real (nat_lit 100000) Real.instNatCast
+                      Phi7PrimeSquares.largePrimes._proof_3)))))
+            (@Nat.cast.{0} Real Real.instNatCast a))
+          (@Dvd.dvd.{0} Nat Nat.instDvd
+            (@HPow.hPow.{0, 0, 0} Nat Nat Nat
+              (@instHPow.{0, 0} Nat Nat (@NPow.toPow.{0} Nat (@Monoid.toNPow.{0} Nat Nat.instMonoid))) a
+              (@OfNat.ofNat.{0} Nat (nat_lit 2) (instOfNatNat (nat_lit 2))))
+            (Phi7PrimeSquares.phiSeven x)))
+        (Nat.decidablePrime a)
+        (@instDecidableAnd
+          (@LT.lt.{0} Real Real.instLT
+            (@HPow.hPow.{0, 0, 0} Real Real Real (@instHPow.{0, 0} Real Real Real.instPow)
+              (@Nat.cast.{0} Real Real.instNatCast H)
+              (@HSub.hSub.{0, 0, 0} Real Real Real (@instHSub.{0} Real Real.instSub)
+                (@HDiv.hDiv.{0, 0, 0} Real Real Real
+                  (@instHDiv.{0} Real (@DivInvMonoid.toDiv.{0} Real Real.instDivInvMonoid))
+                  (@OfNat.ofNat.{0} Real (nat_lit 5)
+                    (@instOfNatAtLeastTwo.{0} Real (nat_lit 5) Real.instNatCast Phi7PrimeSquares.largePrimes._proof_1))
+                  (@OfNat.ofNat.{0} Real (nat_lit 2)
+                    (@instOfNatAtLeastTwo.{0} Real (nat_lit 2) Real.instNatCast Phi7PrimeSquares.largePrimes._proof_2)))
+                (@HDiv.hDiv.{0, 0, 0} Real Real Real
+                  (@instHDiv.{0} Real (@DivInvMonoid.toDiv.{0} Real Real.instDivInvMonoid))
+                  (@OfNat.ofNat.{0} Real (nat_lit 1) (@One.toOfNat1.{0} Real Real.instOne))
+                  (@OfNat.ofNat.{0} Real (nat_lit 100000)
+                    (@instOfNatAtLeastTwo.{0} Real (nat_lit 100000) Real.instNatCast
+                      Phi7PrimeSquares.largePrimes._proof_3)))))
+            (@Nat.cast.{0} Real Real.instNatCast a))
+          (@Dvd.dvd.{0} Nat Nat.instDvd
+            (@HPow.hPow.{0, 0, 0} Nat Nat Nat
+              (@instHPow.{0, 0} Nat Nat (@NPow.toPow.{0} Nat (@Monoid.toNPow.{0} Nat Nat.instMonoid))) a
+              (@OfNat.ofNat.{0} Nat (nat_lit 2) (instOfNatNat (nat_lit 2))))
+            (Phi7PrimeSquares.phiSeven x))
+          (Real.decidableLT
+            (@HPow.hPow.{0, 0, 0} Real Real Real (@instHPow.{0, 0} Real Real Real.instPow)
+              (@Nat.cast.{0} Real Real.instNatCast H)
+              (@HSub.hSub.{0, 0, 0} Real Real Real (@instHSub.{0} Real Real.instSub)
+                (@HDiv.hDiv.{0, 0, 0} Real Real Real
+                  (@instHDiv.{0} Real (@DivInvMonoid.toDiv.{0} Real Real.instDivInvMonoid))
+                  (@OfNat.ofNat.{0} Real (nat_lit 5)
+                    (@instOfNatAtLeastTwo.{0} Real (nat_lit 5) Real.instNatCast Phi7PrimeSquares.largePrimes._proof_1))
+                  (@OfNat.ofNat.{0} Real (nat_lit 2)
+                    (@instOfNatAtLeastTwo.{0} Real (nat_lit 2) Real.instNatCast Phi7PrimeSquares.largePrimes._proof_2)))
+                (@HDiv.hDiv.{0, 0, 0} Real Real Real
+                  (@instHDiv.{0} Real (@DivInvMonoid.toDiv.{0} Real Real.instDivInvMonoid))
+                  (@OfNat.ofNat.{0} Real (nat_lit 1) (@One.toOfNat1.{0} Real Real.instOne))
+                  (@OfNat.ofNat.{0} Real (nat_lit 100000)
+                    (@instOfNatAtLeastTwo.{0} Real (nat_lit 100000) Real.instNatCast
+                      Phi7PrimeSquares.largePrimes._proof_3)))))
+            (@Nat.cast.{0} Real Real.instNatCast a))
+          (Nat.decidable_dvd
+            (@HPow.hPow.{0, 0, 0} Nat Nat Nat
+              (@instHPow.{0, 0} Nat Nat (@NPow.toPow.{0} Nat (@Monoid.toNPow.{0} Nat Nat.instMonoid))) a
+              (@OfNat.ofNat.{0} Nat (nat_lit 2) (instOfNatNat (nat_lit 2))))
+            (Phi7PrimeSquares.phiSeven x))))
+    (Nat.divisors (Phi7PrimeSquares.phiSeven x))
+def Phi7PrimeSquares.largePrimeCount : (H : Nat) → Nat :=
+fun (H : Nat) =>
+  @Finset.sum.{0, 0} Nat Nat Nat.instAddCommMonoid
+    (@Finset.Ioc.{0} Nat Nat.instPreorder Nat.instLocallyFiniteOrder H
+      (@HMul.hMul.{0, 0, 0} Nat Nat Nat (@instHMul.{0} Nat instMulNat)
+        (@OfNat.ofNat.{0} Nat (nat_lit 2) (instOfNatNat (nat_lit 2))) H))
+    fun (x : Nat) => @Finset.card.{0} Nat (Phi7PrimeSquares.largePrimes H x)
+Phi7PrimeSquares.large_prime_square_divisors : @Exists.{1} Real fun (C : Real) =>
+  And (@LT.lt.{0} Real Real.instLT (@OfNat.ofNat.{0} Real (nat_lit 0) (@Zero.toOfNat0.{0} Real Real.instZero)) C)
+    (@Exists.{1} Nat fun (H₀ : Nat) =>
+      ∀ (H : Nat),
+        @LE.le.{0} Nat instLENat H₀ H →
+          @LE.le.{0} Real Real.instLE (@Nat.cast.{0} Real Real.instNatCast (Phi7PrimeSquares.largePrimeCount H))
+            (@HMul.hMul.{0, 0, 0} Real Real Real (@instHMul.{0} Real Real.instMul) C
+              (@HPow.hPow.{0, 0, 0} Real Real Real (@instHPow.{0, 0} Real Real Real.instPow)
+                (@Nat.cast.{0} Real Real.instNatCast H)
+                (@HSub.hSub.{0, 0, 0} Real Real Real (@instHSub.{0} Real Real.instSub)
+                  (@OfNat.ofNat.{0} Real (nat_lit 1) (@One.toOfNat1.{0} Real Real.instOne))
+                  (@HDiv.hDiv.{0, 0, 0} Real Real Real
+                    (@instHDiv.{0} Real (@DivInvMonoid.toDiv.{0} Real Real.instDivInvMonoid))
+                    (@OfNat.ofNat.{0} Real (nat_lit 1) (@One.toOfNat1.{0} Real Real.instOne))
+                    (@OfNat.ofNat.{0} Real (nat_lit 20000)
+                      (@instOfNatAtLeastTwo.{0} Real (nat_lit 20000) Real.instNatCast
+                        (@Nat.instAtLeastTwoHAddOfNat
+                          (@OfNat.ofNat.{0} Nat (nat_lit 19999) (instOfNatNat (nat_lit 19999)))
+                          (@Nat.instNeZeroSucc
+                            (@OfNat.ofNat.{0} Nat (nat_lit 19998) (instOfNatNat (nat_lit 19998))))))))))))

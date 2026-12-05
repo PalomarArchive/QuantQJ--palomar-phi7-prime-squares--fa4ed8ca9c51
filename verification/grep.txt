@@ -1,0 +1,4 @@
+$ grep -rnwE "sorry|axiom|native_decide|admit" --include="*.lean" . (excluding .lake)
+CandidateMinors.lean:26:/-- Independent rows of a rectangular matrix admit a square nonsingular selection
+CandidateActualPairData.lean:75:Evertse--Silverman. This is an assumption, not an axiom or a proved Lean theorem.
+Challenge.lean:59:  sorry

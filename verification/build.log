@@ -1,0 +1,608 @@
+ℹ [9047/9146] Built CandidateCompactDenominator (5.0s)
+info: CandidateCompactDenominator.lean:72:0: 'CandidateCompactDenominator.uniform_neighborhood_lower_bound' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: CandidateCompactDenominator.lean:73:0: 'CandidateCompactDenominator.weighted_box_lower_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [9048/9146] Built CandidateUnitBalancing (6.1s)
+info: CandidateUnitBalancing.lean:69:0: 'CandidateUnitBalancing.exists_unit_norm_le_mul' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: CandidateUnitBalancing.lean:70:0: 'CandidateUnitBalancing.exists_unit_mixedEmbedding_norm_le_mul' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+ℹ [9049/9146] Built CandidateChartCenterTransfer (6.0s)
+info: CandidateChartCenterTransfer.lean:95:0: 'CandidateChartCenterTransfer.maximal_perturbation_lower_bound' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: CandidateChartCenterTransfer.lean:96:0: 'CandidateChartCenterTransfer.isCompact_centerSet' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: CandidateChartCenterTransfer.lean:97:0: 'CandidateChartCenterTransfer.eval_chartPolynomial_zero' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: CandidateChartCenterTransfer.lean:98:0: 'CandidateChartCenterTransfer.denominator_lower_bound_on_centerSet' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: CandidateChartCenterTransfer.lean:99:0: 'CandidateChartCenterTransfer.denominator_ne_zero_on_centerSet' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: CandidateChartCenterTransfer.lean:100:0: 'CandidateChartCenterTransfer.mem_centerSet_of_maximal_perturbation' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+ℹ [9050/9146] Built CandidateChartUniformSize (6.1s)
+info: CandidateChartUniformSize.lean:88:0: 'CandidateChartUniformSize.compact_vector_bounds' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: CandidateChartUniformSize.lean:89:0: 'CandidateChartUniformSize.eventually_small_perturbation' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: CandidateChartUniformSize.lean:90:0: 'CandidateChartUniformSize.compact_eventually_small_perturbation' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+ℹ [9051/9146] Built CandidateRationalDeterminant (6.1s)
+info: CandidateRationalDeterminant.lean:42:0: 'CandidateRationalDeterminant.row_denominator_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [9052/9146] Built CandidateCyclotomicSevenPID (6.3s)
+info: CandidateCyclotomicSevenPID.lean:92:0: 'CandidateCyclotomicSevenPID.orderOf_two_mod_seven' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: CandidateCyclotomicSevenPID.lean:93:0: 'CandidateCyclotomicSevenPID.orderOf_three_mod_seven' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: CandidateCyclotomicSevenPID.lean:94:0: 'CandidateCyclotomicSevenPID.minkowskiBound_lt_five' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: CandidateCyclotomicSevenPID.lean:95:0: 'CandidateCyclotomicSevenPID.seven_pid' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [9053/9146] Built CandidateEmbeddingCoefficientBound (6.6s)
+info: CandidateEmbeddingCoefficientBound.lean:51:0: 'CandidateEmbeddingCoefficientBound.exists_coefficient_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [9054/9146] Built CandidateHomogeneous (6.6s)
+info: CandidateHomogeneous.lean:174:0: 'CandidateHomogeneous.specializeFirst_totalDegree_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: CandidateHomogeneous.lean:175:0: 'CandidateHomogeneous.eval_specializeFirst' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: CandidateHomogeneous.lean:176:0: 'CandidateHomogeneous.specializeFirst_ne_zero' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: CandidateHomogeneous.lean:177:0: 'CandidateHomogeneous.specializeFirst_injective' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: CandidateHomogeneous.lean:178:0: 'CandidateHomogeneous.specializeFirst_eq_aeval' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: CandidateHomogeneous.lean:179:0: 'CandidateHomogeneous.specializeFirst' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: CandidateHomogeneous.lean:180:0: 'CandidateHomogeneous.specializeFirst_eq_zero_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: CandidateHomogeneous.lean:181:0: 'CandidateHomogeneous.degree_card' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: CandidateHomogeneous.lean:182:0: 'CandidateHomogeneous.jet_multiplicity' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: CandidateHomogeneous.lean:183:0: 'CandidateHomogeneous.homogeneousEquiv' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: CandidateHomogeneous.lean:184:0: 'CandidateHomogeneous.homogeneousFiniteDimensional' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: CandidateHomogeneous.lean:185:0: 'CandidateHomogeneous.homogeneous_finrank' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: CandidateHomogeneous.lean:186:0: 'CandidateHomogeneous.finrank_W' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: CandidateHomogeneous.lean:187:0: 'CandidateHomogeneous.finrank_six_rows' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [9055/9146] Built CandidateRationalChartAnalytic (14s)
+info: CandidateRationalChartAnalytic.lean:50:0: 'CandidateRationalChartAnalytic.polynomial_eval_analytic' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: CandidateRationalChartAnalytic.lean:51:0: 'CandidateRationalChartAnalytic.polynomial_composition_analytic' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: CandidateRationalChartAnalytic.lean:52:0: 'CandidateRationalChartAnalytic.rational_chart_column_analytic' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: CandidateRationalChartAnalytic.lean:53:0: 'CandidateRationalChartAnalytic.rational_chart_column_has_series' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+ℹ [9056/9146] Built CandidateTotalRows (14s)
+info: CandidateTotalRows.lean:46:0: 'CandidateTotalRows.default_rows' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: CandidateTotalRows.lean:47:0: 'CandidateTotalRows.extend_rows' depends on axioms: [propext, Classical.choice, Quot.sound]
+✔ [9057/9146] Built Statements (14s)
+ℹ [9058/9146] Built CandidateTarget (14s)
+info: CandidateTarget.lean:52:0: 'CandidateTarget.phiSeven_pos' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: CandidateTarget.lean:53:0: 'CandidateTarget.phiSeven_eq_cyclotomic_eval' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: CandidateTarget.lean:54:0: 'CandidateTarget.mem_largePrimes' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [9059/9146] Built CandidateMinors (8.7s)
+info: CandidateMinors.lean:104:0: 'CandidateMinors.candidate_rank_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: CandidateMinors.lean:105:0: 'CandidateMinors.rank_lt_of_fewer_rows' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: CandidateMinors.lean:106:0: 'CandidateMinors.eventually_zero_of_power_bounds' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: CandidateMinors.lean:107:0: 'CandidateMinors.exists_independent_rows' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: CandidateMinors.lean:108:0: 'CandidateMinors.exists_nonsingular_columns' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: CandidateMinors.lean:109:0: 'CandidateMinors.exists_nonzero_minor_of_le_rank' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: CandidateMinors.lean:110:0: 'CandidateMinors.rank_lt_of_minors_vanish' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [9060/9146] Built CandidateDenominator (8.9s)
+info: CandidateDenominator.lean:49:0: 'CandidateDenominator.cleared_determinant' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: CandidateDenominator.lean:50:0: 'CandidateDenominator.nonzero_integer_abs' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: CandidateDenominator.lean:51:0: 'CandidateDenominator.determinant_lower_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [9061/9146] Built CandidateEliminationDeterminant (9.5s)
+info: CandidateEliminationDeterminant.lean:129:0: 'CandidateEliminationDeterminant.exists_det_ne_zero_of_span' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: CandidateEliminationDeterminant.lean:130:0: 'CandidateEliminationDeterminant.eval₂_eq_sum_columns' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: CandidateEliminationDeterminant.lean:131:0: 'CandidateEliminationDeterminant.map_det_eq_zero_of_common_zero' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: CandidateEliminationDeterminant.lean:132:0: 'CandidateEliminationDeterminant.eval₂_eq_zero_of_mem_span' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: CandidateEliminationDeterminant.lean:133:0: 'CandidateEliminationDeterminant.det_isHomogeneous' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [9062/9146] Built CandidateLeadingChart (9.7s)
+info: CandidateLeadingChart.lean:35:0: 'CandidateLeadingChart.exists_maximal_nonzero' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: CandidateLeadingChart.lean:36:0: 'CandidateLeadingChart.large_prime_ne_seven' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [9063/9146] Built CandidateGrid (14s)
+info: CandidateGrid.lean:97:0: 'CandidateGrid.zeros_card_le_degree_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: CandidateGrid.lean:98:0: 'CandidateGrid.sum_slice_zeros_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: CandidateGrid.lean:99:0: 'CandidateGrid.pad_card' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: CandidateGrid.lean:100:0: 'CandidateGrid.zeros_card_equal' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: CandidateGrid.lean:101:0: 'CandidateGrid.zeros_card_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [9064/9146] Built CandidateCone (14s)
+info: CandidateCone.lean:96:0: 'CandidateCone.candidate_cone_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: CandidateCone.lean:97:0: 'CandidateCone.scale_exponent' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: CandidateCone.lean:98:0: 'CandidateCone.candidate_scale' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: CandidateCone.lean:99:0: 'CandidateCone.candidate_log_absorption' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: CandidateCone.lean:100:0: 'CandidateCone.cone_identity' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: CandidateCone.lean:101:0: 'CandidateCone.cone_large' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: CandidateCone.lean:102:0: 'CandidateCone.cone_small' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [9065/9146] Built CandidateBoxAssignment (9.0s)
+info: CandidateBoxAssignment.lean:73:0: 'CandidateBoxAssignment.boxIndex_mem' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: CandidateBoxAssignment.lean:74:0: 'CandidateBoxAssignment.card_boxLabels' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: CandidateBoxAssignment.lean:75:0: 'CandidateBoxAssignment.distance_to_center' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: CandidateBoxAssignment.lean:76:0: 'CandidateBoxAssignment.same_box_distance' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [9066/9146] Built CandidateNormMatrix (10s)
+info: CandidateNormMatrix.lean:251:0: 'CandidateNormMatrix.det_mulMat4_eq_zero_of_relation' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: CandidateNormMatrix.lean:252:0: 'CandidateNormMatrix.exists_sign_of_det_eq_zero' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: CandidateNormMatrix.lean:253:0: 'CandidateNormMatrix.det_mulMat4_scale' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: CandidateNormMatrix.lean:254:0: 'CandidateNormMatrix.natDegree_det_mulMat4_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [9067/9146] Built CandidateIndexSixteenValuation (10s)
+info: CandidateIndexSixteenValuation.lean:212:0: 'CandidateIndexSixteenValuation.exists_common_shift' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: CandidateIndexSixteenValuation.lean:213:0: 'CandidateIndexSixteenValuation.exists_common_value' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: CandidateIndexSixteenValuation.lean:214:0: 'CandidateIndexSixteenValuation.sixteen_dvd_card' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: CandidateIndexSixteenValuation.lean:215:0: 'CandidateIndexSixteenValuation.sixteen_dvd_index' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: CandidateIndexSixteenValuation.lean:275:0: 'CandidateIndexSixteenValuation.sixteen_dvd_index_of_point' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: CandidateIndexSixteenValuation.lean:276:0: 'CandidateIndexSixteenValuation.model_independent' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [9068/9146] Built CandidateLexValuation (10s)
+info: CandidateLexValuation.lean:173:0: 'CandidateLexValuation.val_sq_eq_prod' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: CandidateLexValuation.lean:174:0: 'CandidateLexValuation.val_const_sub' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [9069/9146] Built CandidateCyclotomicIdealGenerator (5.3s)
+info: CandidateCyclotomicIdealGenerator.lean:69:0: 'CandidateCyclotomicIdealGenerator.exists_generator_of_absNorm' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: CandidateCyclotomicIdealGenerator.lean:70:0: 'CandidateCyclotomicIdealGenerator.exists_square_factor_of_span_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: CandidateCyclotomicIdealGenerator.lean:71:0: 'CandidateCyclotomicIdealGenerator.exists_linear_square_factor' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+ℹ [9070/9146] Built CandidateChartArithmeticCoordinates (9.1s)
+info: CandidateChartArithmeticCoordinates.lean:42:0: 'CandidateChartArithmeticCoordinates.coordinate_scalar' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: CandidateChartArithmeticCoordinates.lean:43:0: 'CandidateChartArithmeticCoordinates.maximal_chart_coordinate' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: CandidateChartArithmeticCoordinates.lean:44:0: 'CandidateChartArithmeticCoordinates.coordinate_ratio' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [9071/9146] Built CandidateDimension (9.2s)
+info: CandidateDimension.lean:140:0: 'CandidateDimension.coordinate_injective' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: CandidateDimension.lean:141:0: 'CandidateDimension.exists_nonzero_minor' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: CandidateDimension.lean:142:0: 'CandidateDimension.candidate_nullity' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: CandidateDimension.lean:143:0: 'CandidateDimension.candidate_auxiliaries' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: CandidateDimension.lean:144:0: 'CandidateDimension.nonzero_minor_not_proportional' depends on axioms: [propext, Quot.sound]
+info: CandidateDimension.lean:145:0: 'CandidateDimension.nonzero_minor_independent' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: CandidateDimension.lean:146:0: 'CandidateDimension.candidate_independent_auxiliaries' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [9072/9146] Built CandidateTaylorPolynomial (9.2s)
+info: CandidateTaylorPolynomial.lean:93:0: 'CandidateTaylorPolynomial.partialSum_eq_sum_support' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: CandidateTaylorPolynomial.lean:94:0: 'CandidateTaylorPolynomial.support_degree_lt' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: CandidateTaylorPolynomial.lean:95:0: 'CandidateTaylorPolynomial.eval_diagonalPolynomial' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: CandidateTaylorPolynomial.lean:96:0: 'CandidateTaylorPolynomial.diagonalPolynomial_totalDegree_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: CandidateTaylorPolynomial.lean:97:0: 'CandidateTaylorPolynomial.eval_taylorPolynomial' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: CandidateTaylorPolynomial.lean:98:0: 'CandidateTaylorPolynomial.taylorPolynomial_totalDegree_lt' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [9073/9146] Built CandidateTaylorFinite (9.2s)
+info: CandidateTaylorFinite.lean:106:0: 'CandidateTaylorFinite.weighted_finite_det_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: CandidateTaylorFinite.lean:107:0: 'CandidateTaylorFinite.det_finite_jet_expansion' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: CandidateTaylorFinite.lean:108:0: 'CandidateTaylorFinite.repeated_jet_det_zero' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: CandidateTaylorFinite.lean:109:0: 'CandidateTaylorFinite.det_finite_jet_expansion_injective' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: CandidateTaylorFinite.lean:110:0: 'CandidateTaylorFinite.det_zero_of_fewer_jets' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [9074/9146] Built CandidatePolynomialTranslation (9.4s)
+info: CandidatePolynomialTranslation.lean:97:0: 'CandidatePolynomialTranslation.eval_translate' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: CandidatePolynomialTranslation.lean:98:0: 'CandidatePolynomialTranslation.continuous_coeff_translate' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: CandidatePolynomialTranslation.lean:99:0: 'CandidatePolynomialTranslation.support_translate_subset' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: CandidatePolynomialTranslation.lean:101:0: 'CandidatePolynomialTranslation.specialize_universalTranslate' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: CandidatePolynomialTranslation.lean:102:0: 'CandidatePolynomialTranslation.coeff_translate' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: CandidatePolynomialTranslation.lean:103:0: 'CandidatePolynomialTranslation.coeff_translate_eq_zero_of_not_mem' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: CandidatePolynomialTranslation.lean:104:0: 'CandidatePolynomialTranslation.support_translate_subset_family' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: CandidatePolynomialTranslation.lean:105:0: 'CandidatePolynomialTranslation.coeff_translate_eq_zero_of_not_mem_family' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+ℹ [9075/9146] Built CandidateWeightSelection (9.8s)
+info: CandidateWeightSelection.lean:185:0: 'CandidateWeightSelection.any_exponent_selection_weight_unscaled' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: CandidateWeightSelection.lean:186:0: 'CandidateWeightSelection.jetToExponent_exponentToJet' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: CandidateWeightSelection.lean:187:0: 'CandidateWeightSelection.exponentToJet_injective' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: CandidateWeightSelection.lean:188:0: 'CandidateWeightSelection.exponentToJet_weight' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: CandidateWeightSelection.lean:189:0: 'CandidateWeightSelection.any_exponent_selection_weight' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: CandidateWeightSelection.lean:190:0: 'CandidateWeightSelection.any_jet_selection_weight_unscaled' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: CandidateWeightSelection.lean:191:0: 'CandidateWeightSelection.mem_cheapJets' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: CandidateWeightSelection.lean:192:0: 'CandidateWeightSelection.cheapJets_card' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: CandidateWeightSelection.lean:193:0: 'CandidateWeightSelection.cheapJets_weight_sum' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: CandidateWeightSelection.lean:194:0: 'CandidateWeightSelection.any_jet_selection_weight' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: CandidateWeightSelection.lean:195:0: 'CandidateWeightSelection.threshold_sum_lower_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: CandidateWeightSelection.lean:196:0: 'CandidateWeightSelection.candidate_selection_weight' depends on axioms: [propext, Classical.choice, Quot.sound]
+⚠ [9076/9146] Built Challenge (9.4s)
+warning: Challenge.lean:56:8: declaration uses `sorry`
+ℹ [9077/9146] Built CandidateCyclotomicPowerBasis (9.5s)
+info: CandidateCyclotomicPowerBasis.lean:66:0: 'CandidateCyclotomicPowerBasis.phi_monic' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: CandidateCyclotomicPowerBasis.lean:67:0: 'CandidateCyclotomicPowerBasis.phi_irreducible' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: CandidateCyclotomicPowerBasis.lean:68:0: 'CandidateCyclotomicPowerBasis.natDegree_phi' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: CandidateCyclotomicPowerBasis.lean:69:0: 'CandidateCyclotomicPowerBasis.powerBasis_dim' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: CandidateCyclotomicPowerBasis.lean:70:0: 'CandidateCyclotomicPowerBasis.powerBasis_gen' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: CandidateCyclotomicPowerBasis.lean:71:0: 'CandidateCyclotomicPowerBasis.basis_eq_pow' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: CandidateCyclotomicPowerBasis.lean:72:0: 'CandidateCyclotomicPowerBasis.phi_eq_sum' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: CandidateCyclotomicPowerBasis.lean:73:0: 'CandidateCyclotomicPowerBasis.zeta_sum_seven' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: CandidateCyclotomicPowerBasis.lean:74:0: 'CandidateCyclotomicPowerBasis.zeta_pow_six' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: CandidateCyclotomicPowerBasis.lean:75:0: 'CandidateCyclotomicPowerBasis.finrank_K' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: CandidateCyclotomicPowerBasis.lean:77:0: 'CandidateCyclotomicPowerBasis.numberField_K' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [9078/9146] Built CandidateEvaluation (10s)
+info: CandidateEvaluation.lean:55:0: 'CandidateEvaluation.coefficientEmbedding_injective' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: CandidateEvaluation.lean:56:0: 'CandidateEvaluation.evaluationMap_apply' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: CandidateEvaluation.lean:57:0: 'CandidateEvaluation.mem_kernel_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [9079/9146] Built CandidateCyclotomicSquareDivisibility (10s)
+info: CandidateCyclotomicSquareDivisibility.lean:101:0: 'CandidateCyclotomicSquareDivisibility.cyclotomic_eval' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: CandidateCyclotomicSquareDivisibility.lean:102:0: 'CandidateCyclotomicSquareDivisibility.taylor_identity' depends on axioms: [propext, Quot.sound]
+info: CandidateCyclotomicSquareDivisibility.lean:103:0: 'CandidateCyclotomicSquareDivisibility.derivative_relation' depends on axioms: [propext, Quot.sound]
+info: CandidateCyclotomicSquareDivisibility.lean:104:0: 'CandidateCyclotomicSquareDivisibility.derivative_coprime' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: CandidateCyclotomicSquareDivisibility.lean:105:0: 'CandidateCyclotomicSquareDivisibility.zeta_sub_int_mem_square' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+ℹ [9080/9146] Built CandidateCyclotomicChartFormulas (10s)
+info: CandidateCyclotomicChartFormulas.lean:148:0: 'CandidateCyclotomicChartFormulas.square_mul_adjugate_square' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: CandidateCyclotomicChartFormulas.lean:149:0: 'CandidateCyclotomicChartFormulas.numerator_identity_of_mulVec' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: CandidateCyclotomicChartFormulas.lean:150:0: 'CandidateCyclotomicChartFormulas.chartMatrix_square_mulVec_P' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: CandidateCyclotomicChartFormulas.lean:152:0: 'CandidateCyclotomicChartFormulas.chartBeta_self' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: CandidateCyclotomicChartFormulas.lean:153:0: 'CandidateCyclotomicChartFormulas.adjugate_square_mul_square' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: CandidateCyclotomicChartFormulas.lean:154:0: 'CandidateCyclotomicChartFormulas.chartMatrix_square_mulVec_U' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: CandidateCyclotomicChartFormulas.lean:155:0: 'CandidateCyclotomicChartFormulas.chartMatrix_square_mulVec_V' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: CandidateCyclotomicChartFormulas.lean:156:0: 'CandidateCyclotomicChartFormulas.exists_eval_chartU_ne_zero' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: CandidateCyclotomicChartFormulas.lean:158:0: 'CandidateCyclotomicChartFormulas.eval_adjugate_square_basis' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: CandidateCyclotomicChartFormulas.lean:159:0: 'CandidateCyclotomicChartFormulas.evaluated_chart_numerator_identity' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+ℹ [9081/9146] Built CandidateEliminantNonvanishing (9.6s)
+info: CandidateEliminantNonvanishing.lean:183:0: 'CandidateEliminantNonvanishing.eliminant_ne_zero_of_degree' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: CandidateEliminantNonvanishing.lean:184:0: 'CandidateEliminantNonvanishing.exists_eliminant_ne_zero' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [9082/9146] Built CandidateFinalAssembly (9.5s)
+info: CandidateFinalAssembly.lean:78:0: 'CandidateFinalAssembly.card_pairs' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: CandidateFinalAssembly.lean:79:0: 'CandidateFinalAssembly.mem_pairs' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: CandidateFinalAssembly.lean:80:0: 'CandidateFinalAssembly.count_le_of_labels' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: CandidateFinalAssembly.lean:81:0: 'CandidateFinalAssembly.powerSaving_of_labels' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [9083/9146] Built CandidateRoundedBoxCount (10s)
+info: CandidateRoundedBoxCount.lean:89:0: 'CandidateRoundedBoxCount.rounded_box_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: CandidateRoundedBoxCount.lean:90:0: 'CandidateRoundedBoxCount.rounded_count_at_height' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: CandidateRoundedBoxCount.lean:91:0: 'CandidateRoundedBoxCount.scaled_count_at_height' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [9084/9146] Built CandidateHomogeneousGrid (7.9s)
+info: CandidateHomogeneousGrid.lean:38:0: 'CandidateHomogeneousGrid.homogeneous_grid_sum' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: CandidateHomogeneousGrid.lean:39:0: 'CandidateHomogeneousGrid.degree640_grid_sum' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [9085/9146] Built CandidateTaylorMatrix (7.6s)
+info: CandidateTaylorMatrix.lean:88:0: 'CandidateTaylorMatrix.evaluation_factorization' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: CandidateTaylorMatrix.lean:89:0: 'CandidateTaylorMatrix.monomial_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: CandidateTaylorMatrix.lean:90:0: 'CandidateTaylorMatrix.polynomial_det_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [9086/9146] Built CandidateCompactCoefficientDeterminant (7.8s)
+info: CandidateCompactCoefficientDeterminant.lean:97:0: 'CandidateCompactCoefficientDeterminant.coefficientConstant_nonneg' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: CandidateCompactCoefficientDeterminant.lean:98:0: 'CandidateCompactCoefficientDeterminant.continuous_coefficientConstant' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: CandidateCompactCoefficientDeterminant.lean:99:0: 'CandidateCompactCoefficientDeterminant.coefficientConstant_bounded_on_compact' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: CandidateCompactCoefficientDeterminant.lean:100:0: 'CandidateCompactCoefficientDeterminant.weighted_det_bound_on_compact' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: CandidateCompactCoefficientDeterminant.lean:101:0: 'CandidateCompactCoefficientDeterminant.candidate_weighted_det_bound_on_compact' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+ℹ [9087/9146] Built CandidateBalancedCoefficients (8.0s)
+info: CandidateBalancedCoefficients.lean:87:0: 'CandidateBalancedCoefficients.abs_norm_unit_mul' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: CandidateBalancedCoefficients.lean:88:0: 'CandidateBalancedCoefficients.exists_unit_coefficient_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: CandidateBalancedCoefficients.lean:89:0: 'CandidateBalancedCoefficients.cyclotomic_seven_norm_p_coefficients' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+ℹ [9088/9146] Built CandidateNormalization (8.1s)
+info: CandidateNormalization.lean:56:0: 'CandidateNormalization.eval_homogeneous_scale' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: CandidateNormalization.lean:57:0: 'CandidateNormalization.evaluateRow_scale' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: CandidateNormalization.lean:58:0: 'CandidateNormalization.normalized_vanishing_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: CandidateNormalization.lean:59:0: 'CandidateNormalization.normalized_kernel_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [9089/9146] Built CandidateCyclotomicFieldStructure (8.3s)
+info: CandidateCyclotomicFieldStructure.lean:59:0: 'CandidateCyclotomicFieldStructure.zeta_isPrimitiveRoot' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: CandidateCyclotomicFieldStructure.lean:60:0: 'CandidateCyclotomicFieldStructure.cyclotomicExtension' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: CandidateCyclotomicFieldStructure.lean:61:0: 'CandidateCyclotomicFieldStructure.totallyComplex' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: CandidateCyclotomicFieldStructure.lean:62:0: 'CandidateCyclotomicFieldStructure.real_places_zero' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: CandidateCyclotomicFieldStructure.lean:63:0: 'CandidateCyclotomicFieldStructure.complex_places_three' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: CandidateCyclotomicFieldStructure.lean:64:0: 'CandidateCyclotomicFieldStructure.discriminant_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: CandidateCyclotomicFieldStructure.lean:65:0: 'CandidateCyclotomicFieldStructure.discriminant_natAbs' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [9090/9146] Built CandidateAuxiliaries (8.4s)
+info: CandidateAuxiliaries.lean:64:0: 'CandidateAuxiliaries.independent_auxiliaries' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: CandidateAuxiliaries.lean:65:0: 'CandidateAuxiliaries.rowBasis' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: CandidateAuxiliaries.lean:66:0: 'CandidateAuxiliaries.evaluationMatrix' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: CandidateAuxiliaries.lean:67:0: 'CandidateAuxiliaries.evaluationMatrix_rank' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: CandidateAuxiliaries.lean:68:0: 'CandidateAuxiliaries.independent_auxiliaries_of_minors' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [9091/9146] Built CandidateCyclotomicChartEvaluation (8.1s)
+info: CandidateCyclotomicChartEvaluation.lean:74:0: 'CandidateCyclotomicChartEvaluation.eval_chartBeta_congr' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: CandidateCyclotomicChartEvaluation.lean:75:0: 'CandidateCyclotomicChartEvaluation.map_companion' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: CandidateCyclotomicChartEvaluation.lean:76:0: 'CandidateCyclotomicChartEvaluation.eval_chartMatrix_congr' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: CandidateCyclotomicChartEvaluation.lean:77:0: 'CandidateCyclotomicChartEvaluation.eval_chartU_congr' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: CandidateCyclotomicChartEvaluation.lean:78:0: 'CandidateCyclotomicChartEvaluation.eval_chartV_congr' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: CandidateCyclotomicChartEvaluation.lean:79:0: 'CandidateCyclotomicChartEvaluation.eval_chartP_reset' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: CandidateCyclotomicChartEvaluation.lean:81:0: 'CandidateCyclotomicChartEvaluation.eval_chartNorm_congr' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [9092/9146] Built CandidateIndexSixteenDegree (9.6s)
+info: CandidateIndexSixteenDegree.lean:150:0: 'CandidateIndexSixteenDegree.sixteen_le_finrank' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: CandidateIndexSixteenDegree.lean:151:0: 'CandidateIndexSixteenDegree.exists_map_sum_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: CandidateIndexSixteenDegree.lean:152:0: 'CandidateIndexSixteenDegree.linearIndependent_of_distinct_cosets' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+ℹ [9093/9146] Built CandidatePowerBasisMatrix (8.6s)
+info: CandidatePowerBasisMatrix.lean:95:0: 'CandidatePowerBasisMatrix.leftMulMatrix_generator' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: CandidatePowerBasisMatrix.lean:96:0: 'CandidatePowerBasisMatrix.leftMulMatrix_coordinates' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: CandidatePowerBasisMatrix.lean:97:0: 'CandidatePowerBasisMatrix.norm_eq_companion_det' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: CandidatePowerBasisMatrix.lean:98:0: 'CandidatePowerBasisMatrix.repr_one' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: CandidatePowerBasisMatrix.lean:99:0: 'CandidatePowerBasisMatrix.repr_generator' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: CandidatePowerBasisMatrix.lean:100:0: 'CandidatePowerBasisMatrix.arithmetic_matrix_equation' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [9094/9146] Built CandidateNormBezout (10s)
+info: CandidateNormBezout.lean:254:0: 'CandidateNormBezout.X_pow_eq_sum' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: CandidateNormBezout.lean:255:0: 'CandidateNormBezout.pow_eq_zero_of_norms' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [9095/9146] Built CandidateWeightedDeterminant (6.8s)
+info: CandidateWeightedDeterminant.lean:63:0: 'CandidateWeightedDeterminant.indexed_weight_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: CandidateWeightedDeterminant.lean:64:0: 'CandidateWeightedDeterminant.candidate_polynomial_det_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: CandidateWeightedDeterminant.lean:65:0: 'CandidateWeightedDeterminant.candidate_partialSum_det_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [9096/9146] Built CandidateIntegerConeCount (7.3s)
+info: CandidateIntegerConeCount.lean:137:0: 'CandidateIntegerConeCount.interval_card' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: CandidateIntegerConeCount.lean:138:0: 'CandidateIntegerConeCount.integer_slice_count' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: CandidateIntegerConeCount.lean:139:0: 'CandidateIntegerConeCount.integer_cone_count' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: CandidateIntegerConeCount.lean:140:0: 'CandidateIntegerConeCount.real_interval_to_integer' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: CandidateIntegerConeCount.lean:141:0: 'CandidateIntegerConeCount.real_cone_count' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [9097/9146] Built CandidateCyclotomicBalancedFactorization (6.5s)
+info: CandidateCyclotomicBalancedFactorization.lean:40:0: 'CandidateCyclotomicBalancedFactorization.unit_adjust_square' depends on axioms: [propext]
+info: CandidateCyclotomicBalancedFactorization.lean:41:0: 'CandidateCyclotomicBalancedFactorization.exists_uniform_balanced_factorization' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+ℹ [9098/9146] Built CandidateCyclotomicPrimeIdeal (6.4s)
+info: CandidateCyclotomicPrimeIdeal.lean:89:0: 'CandidateCyclotomicPrimeIdeal.integerPowerBasis_gen' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: CandidateCyclotomicPrimeIdeal.lean:90:0: 'CandidateCyclotomicPrimeIdeal.integerPowerBasis_minpoly' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: CandidateCyclotomicPrimeIdeal.lean:91:0: 'CandidateCyclotomicPrimeIdeal.residueMap_zeta' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: CandidateCyclotomicPrimeIdeal.lean:92:0: 'CandidateCyclotomicPrimeIdeal.residueMap_surjective' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: CandidateCyclotomicPrimeIdeal.lean:93:0: 'CandidateCyclotomicPrimeIdeal.primeIdeal_isPrime' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: CandidateCyclotomicPrimeIdeal.lean:94:0: 'CandidateCyclotomicPrimeIdeal.primeIdeal_isMaximal' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: CandidateCyclotomicPrimeIdeal.lean:95:0: 'CandidateCyclotomicPrimeIdeal.prime_mem_primeIdeal' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: CandidateCyclotomicPrimeIdeal.lean:96:0: 'CandidateCyclotomicPrimeIdeal.zeta_sub_int_mem_primeIdeal' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: CandidateCyclotomicPrimeIdeal.lean:97:0: 'CandidateCyclotomicPrimeIdeal.primeIdeal_absNorm' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: CandidateCyclotomicPrimeIdeal.lean:98:0: 'CandidateCyclotomicPrimeIdeal.exists_primeIdeal' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: CandidateCyclotomicPrimeIdeal.lean:100:0: 'CandidateCyclotomicPrimeIdeal.isRootMod_of_dvd' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: CandidateCyclotomicPrimeIdeal.lean:102:0: 'CandidateCyclotomicPrimeIdeal.exists_primeIdeal_of_dvd' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [9099/9146] Built CandidateCoefficientDenominators (6.6s)
+info: CandidateCoefficientDenominators.lean:102:0: 'CandidateCoefficientDenominators.row_basis_normalized_evaluation_denominator' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: CandidateCoefficientDenominators.lean:103:0: 'CandidateCoefficientDenominators.common_evaluation_denominator' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: CandidateCoefficientDenominators.lean:104:0: 'CandidateCoefficientDenominators.row_basis_coefficient_denominator' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: CandidateCoefficientDenominators.lean:105:0: 'CandidateCoefficientDenominators.row_basis_evaluation_denominator' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+ℹ [9100/9146] Built CandidateProjectiveAuxiliaries (6.8s)
+info: CandidateProjectiveAuxiliaries.lean:126:0: 'CandidateProjectiveAuxiliaries.original_chart_auxiliaries_of_normalized_minors' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: CandidateProjectiveAuxiliaries.lean:127:0: 'CandidateProjectiveAuxiliaries.chartPoint_coordinate' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: CandidateProjectiveAuxiliaries.lean:128:0: 'CandidateProjectiveAuxiliaries.eval_chartPolynomialMap' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: CandidateProjectiveAuxiliaries.lean:129:0: 'CandidateProjectiveAuxiliaries.chartPolynomialMap_injective' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: CandidateProjectiveAuxiliaries.lean:130:0: 'CandidateProjectiveAuxiliaries.chartCoefficientEmbedding_injective' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: CandidateProjectiveAuxiliaries.lean:131:0: 'CandidateProjectiveAuxiliaries.independent_chart_auxiliaries' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: CandidateProjectiveAuxiliaries.lean:132:0: 'CandidateProjectiveAuxiliaries.independent_chart_auxiliaries_of_minors' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+ℹ [9101/9146] Built CandidateRationalChartCoordinates (6.7s)
+info: CandidateRationalChartCoordinates.lean:66:0: 'CandidateRationalChartCoordinates.map_companion' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: CandidateRationalChartCoordinates.lean:67:0: 'CandidateRationalChartCoordinates.map_coordinateMatrix' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: CandidateRationalChartCoordinates.lean:68:0: 'CandidateRationalChartCoordinates.evaluatedChartMatrix_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: CandidateRationalChartCoordinates.lean:69:0: 'CandidateRationalChartCoordinates.center_zero' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: CandidateRationalChartCoordinates.lean:70:0: 'CandidateRationalChartCoordinates.eval_chartBeta_center' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: CandidateRationalChartCoordinates.lean:71:0: 'CandidateRationalChartCoordinates.matrix_at_center' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: CandidateRationalChartCoordinates.lean:72:0: 'CandidateRationalChartCoordinates.norm_at_center' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [9102/9146] Built CandidateIndexSixteenExtension (6.8s)
+info: CandidateIndexSixteenExtension.lean:101:0: 'CandidateIndexSixteenExtension.exists_valuationSubring_extension' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: CandidateIndexSixteenExtension.lean:102:0: 'CandidateIndexSixteenExtension.sixteen_le_finrank_of_valuation' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+ℹ [9103/9146] Built CandidateUniformGeneration (7.9s)
+info: CandidateUniformGeneration.lean:289:0: 'CandidateUniformGeneration.no_common_root' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: CandidateUniformGeneration.lean:290:0: 'CandidateUniformGeneration.pow_eq_zero_all' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: CandidateUniformGeneration.lean:291:0: 'CandidateUniformGeneration.monomial_mem_of_degree' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [9104/9146] Built CandidateFixedSupportEvaluation (6.5s)
+info: CandidateFixedSupportEvaluation.lean:52:0: 'CandidateFixedSupportEvaluation.factorization' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: CandidateFixedSupportEvaluation.lean:53:0: 'CandidateFixedSupportEvaluation.support_weight_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: CandidateFixedSupportEvaluation.lean:54:0: 'CandidateFixedSupportEvaluation.monomial_box_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [9105/9146] Built CandidateOccupiedBoxes (6.5s)
+info: CandidateOccupiedBoxes.lean:89:0: 'CandidateOccupiedBoxes.resolution_width' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: CandidateOccupiedBoxes.lean:90:0: 'CandidateOccupiedBoxes.same_label_weighted_displacement' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: CandidateOccupiedBoxes.lean:91:0: 'CandidateOccupiedBoxes.occupied_weighted_boxes' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [9106/9146] Built CandidatePermutedConeCount (6.2s)
+info: CandidatePermutedConeCount.lean:50:0: 'CandidatePermutedConeCount.permuted_cone_count' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [9107/9146] Built CandidateCyclotomicFreyFactorization (5.8s)
+info: CandidateCyclotomicFreyFactorization.lean:67:0: 'CandidateCyclotomicFreyFactorization.exists_factorization' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: CandidateCyclotomicFreyFactorization.lean:68:0: 'CandidateCyclotomicFreyFactorization.exists_uniform_balanced_factorization' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+ℹ [9108/9146] Built CandidateCyclotomicFieldReduction (5.6s)
+info: CandidateCyclotomicFieldReduction.lean:56:0: 'CandidateCyclotomicFieldReduction.multiplication_matrix' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: CandidateCyclotomicFieldReduction.lean:57:0: 'CandidateCyclotomicFieldReduction.field_norm_eq_det' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: CandidateCyclotomicFieldReduction.lean:58:0: 'CandidateCyclotomicFieldReduction.chart_norm_is_field_norm' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: CandidateCyclotomicFieldReduction.lean:59:0: 'CandidateCyclotomicFieldReduction.field_equation_to_coordinates' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: CandidateCyclotomicFieldReduction.lean:60:0: 'CandidateCyclotomicFieldReduction.field_equation_to_real_chart' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+ℹ [9109/9146] Built CandidateTwoHyperplanes (5.0s)
+info: CandidateTwoHyperplanes.lean:222:0: 'CandidateTwoHyperplanes.exists_index_no_relation' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: CandidateTwoHyperplanes.lean:223:0: 'CandidateTwoHyperplanes.generic_no_common_point' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [9110/9146] Built CandidateCompactPolynomialDeterminant (5.9s)
+info: CandidateCompactPolynomialDeterminant.lean:55:0: 'CandidateCompactPolynomialDeterminant.compact_polynomial_evaluation_det_bound' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+ℹ [9111/9146] Built CandidateCyclotomicNormalizedReduction (5.2s)
+info: CandidateCyclotomicNormalizedReduction.lean:54:0: 'CandidateCyclotomicNormalizedReduction.scalar_square_cancel' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: CandidateCyclotomicNormalizedReduction.lean:55:0: 'CandidateCyclotomicNormalizedReduction.normalized_factorization' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: CandidateCyclotomicNormalizedReduction.lean:56:0: 'CandidateCyclotomicNormalizedReduction.normalized_beta_coordinate' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: CandidateCyclotomicNormalizedReduction.lean:57:0: 'CandidateCyclotomicNormalizedReduction.normalized_field_equation_to_real_chart' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+ℹ [9112/9146] Built CandidateBoxConeCount (5.0s)
+info: CandidateBoxConeCount.lean:63:0: 'CandidateBoxConeCount.box_cone_count' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [9113/9146] Built CandidateGenericEliminant (6.9s)
+info: CandidateGenericEliminant.lean:223:0: 'CandidateGenericEliminant.generic_forms_no_common_zero' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: CandidateGenericEliminant.lean:224:0: 'CandidateGenericEliminant.generic_monomial_mem' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: CandidateGenericEliminant.lean:225:0: 'CandidateGenericEliminant.generic_eliminant_ne_zero' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [9114/9146] Built CandidateCompactRationalDeterminant (5.6s)
+info: CandidateCompactRationalDeterminant.lean:51:0: 'CandidateCompactRationalDeterminant.rational_det_bound_on_compact' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+ℹ [9115/9146] Built CandidateEliminantPolynomial (5.9s)
+info: CandidateEliminantPolynomial.lean:160:0: 'CandidateEliminantPolynomial.exists_generic_eliminant' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [9116/9146] Built CandidateCompactRationalSelections (5.6s)
+info: CandidateCompactRationalSelections.lean:51:0: 'CandidateCompactRationalSelections.rational_det_bound_all_selections' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+ℹ [9117/9146] Built CandidateRationalEliminant (7.4s)
+info: CandidateRationalEliminant.lean:290:0: 'CandidateRationalEliminant.exists_rational_eliminant' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: CandidateRationalEliminant.lean:291:0: 'CandidateRationalEliminant.exists_minor_ne_zero' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [9118/9146] Built CandidateHomogeneousRationalColumns (5.6s)
+info: CandidateHomogeneousRationalColumns.lean:78:0: 'CandidateHomogeneousRationalColumns.eval_homogeneous_scale' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: CandidateHomogeneousRationalColumns.lean:79:0: 'CandidateHomogeneousRationalColumns.homogeneous_ratio_column' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: CandidateHomogeneousRationalColumns.lean:80:0: 'CandidateHomogeneousRationalColumns.homogeneous_columns_det_bound_all_selections' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+ℹ [9119/9146] Built CandidateBoxAuxiliaries (5.8s)
+info: CandidateBoxAuxiliaries.lean:66:0: 'CandidateBoxAuxiliaries.det_eq_zero_of_abs_lt' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: CandidateBoxAuxiliaries.lean:67:0: 'CandidateBoxAuxiliaries.chart_minor_ne_zero' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: CandidateBoxAuxiliaries.lean:68:0: 'CandidateBoxAuxiliaries.box_auxiliary_rows' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [9120/9146] Built CandidateCyclotomicChartInstantiation (4.8s)
+info: CandidateCyclotomicChartInstantiation.lean:128:0: 'CandidateCyclotomicChartInstantiation.isCompact_normRegion' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: CandidateCyclotomicChartInstantiation.lean:129:0: 'CandidateCyclotomicChartInstantiation.normRegion_zero' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: CandidateCyclotomicChartInstantiation.lean:130:0: 'CandidateCyclotomicChartInstantiation.normRegion_norm_ne_zero' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: CandidateCyclotomicChartInstantiation.lean:131:0: 'CandidateCyclotomicChartInstantiation.chartP_ne_zero_on_centers' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: CandidateCyclotomicChartInstantiation.lean:132:0: 'CandidateCyclotomicChartInstantiation.cyclotomic_columns_det_bound' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: CandidateCyclotomicChartInstantiation.lean:133:0: 'CandidateCyclotomicChartInstantiation.cyclotomic_center_transfer' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: CandidateCyclotomicChartInstantiation.lean:134:0: 'CandidateCyclotomicChartInstantiation.cyclotomic_chart_instantiated' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+ℹ [9121/9146] Built CandidateConjugateEquations (5.9s)
+info: CandidateConjugateEquations.lean:84:0: 'CandidateConjugateEquations.conjugate_equations' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: CandidateConjugateEquations.lean:85:0: 'CandidateConjugateEquations.exists_cyclotomic_eliminant' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [9122/9146] Built CandidateCyclotomicUniformCharts (5.0s)
+info: CandidateCyclotomicUniformCharts.lean:66:0: 'CandidateCyclotomicUniformCharts.cyclotomic_all_charts_uniform' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+ℹ [9123/9146] Built CandidateBoxEliminantCount (6.1s)
+info: CandidateBoxEliminantCount.lean:65:0: 'CandidateBoxEliminantCount.box_count_cyclotomic' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [9124/9146] Built CandidateCyclotomicArithmeticChartBridge (6.1s)
+info: CandidateCyclotomicArithmeticChartBridge.lean:99:0: 'CandidateCyclotomicArithmeticChartBridge.arithmetic_coordinate_ratio' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: CandidateCyclotomicArithmeticChartBridge.lean:100:0: 'CandidateCyclotomicArithmeticChartBridge.arithmetic_maximal_coordinate' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: CandidateCyclotomicArithmeticChartBridge.lean:101:0: 'CandidateCyclotomicArithmeticChartBridge.arithmetic_centers_admissible' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: CandidateCyclotomicArithmeticChartBridge.lean:102:0: 'CandidateCyclotomicArithmeticChartBridge.arithmetic_ratio_at_chart_point' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: CandidateCyclotomicArithmeticChartBridge.lean:103:0: 'CandidateCyclotomicArithmeticChartBridge.arithmetic_alpha_ratio_at_chart_point' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+ℹ [9125/9146] Built CandidateChartConeGeometry (6.1s)
+info: CandidateChartConeGeometry.lean:93:0: 'CandidateChartConeGeometry.polynomial_ratios_uniform_lipschitz' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: CandidateChartConeGeometry.lean:94:0: 'CandidateChartConeGeometry.cyclotomic_ratios_uniform_lipschitz' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: CandidateChartConeGeometry.lean:95:0: 'CandidateChartConeGeometry.cone_of_lipschitz_ratios' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: CandidateChartConeGeometry.lean:96:0: 'CandidateChartConeGeometry.box_point_distance' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [9126/9146] Built CandidateBalancedNormRegion (6.2s)
+info: CandidateBalancedNormRegion.lean:94:0: 'CandidateBalancedNormRegion.coords_smul' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: CandidateBalancedNormRegion.lean:95:0: 'CandidateBalancedNormRegion.maximal_coordinate_ne_zero' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: CandidateBalancedNormRegion.lean:96:0: 'CandidateBalancedNormRegion.center_mem_cube' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: CandidateBalancedNormRegion.lean:97:0: 'CandidateBalancedNormRegion.abs_norm_inv_smul' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: CandidateBalancedNormRegion.lean:98:0: 'CandidateBalancedNormRegion.balanced_center_mem_normRegion' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [9127/9146] Built CandidateUniformConeGeometry (5.9s)
+info: CandidateUniformConeGeometry.lean:41:0: 'CandidateUniformConeGeometry.all_charts_uniform_lipschitz' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [9128/9146] Built CandidateCyclotomicArithmeticDeterminant (5.9s)
+info: CandidateCyclotomicArithmeticDeterminant.lean:75:0: 'CandidateCyclotomicArithmeticDeterminant.arithmetic_normalized_det_bound_all_charts' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+ℹ [9129/9146] Built CandidateCyclotomicHeightCount (5.0s)
+info: CandidateCyclotomicHeightCount.lean:44:0: 'CandidateCyclotomicHeightCount.cyclotomic_count_at_height' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [9130/9146] Built CandidateCyclotomicArithmeticPoint (6.2s)
+info: CandidateCyclotomicArithmeticPoint.lean:67:0: 'CandidateCyclotomicArithmeticPoint.point_zero' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: CandidateCyclotomicArithmeticPoint.lean:68:0: 'CandidateCyclotomicArithmeticPoint.reset_point' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: CandidateCyclotomicArithmeticPoint.lean:69:0: 'CandidateCyclotomicArithmeticPoint.eval_beta_point' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: CandidateCyclotomicArithmeticPoint.lean:70:0: 'CandidateCyclotomicArithmeticPoint.norm_reset_point_ne_zero' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: CandidateCyclotomicArithmeticPoint.lean:71:0: 'CandidateCyclotomicArithmeticPoint.field_alpha_ratio_at_point' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+ℹ [9131/9146] Built CandidateWeightedArithmeticCone (6.0s)
+info: CandidateWeightedArithmeticCone.lean:59:0: 'CandidateWeightedArithmeticCone.weighted_distance' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: CandidateWeightedArithmeticCone.lean:60:0: 'CandidateWeightedArithmeticCone.weighted_arithmetic_cones' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [9132/9146] Built CandidateArithmeticBlock (6.0s)
+info: CandidateArithmeticBlock.lean:48:0: 'CandidateArithmeticBlock.BlockData.card_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [9133/9146] Built CandidatePrimeSquareChartReduction (5.9s)
+info: CandidatePrimeSquareChartReduction.lean:69:0: 'CandidatePrimeSquareChartReduction.exists_uniform_prime_square_chart' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+ℹ [9134/9146] Built CandidateMinorVanishing (6.4s)
+info: CandidateMinorVanishing.lean:263:0: 'CandidateMinorVanishing.det_eq_zero_of_bounds' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: CandidateMinorVanishing.lean:264:0: 'CandidateMinorVanishing.abs_det_sum_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: CandidateMinorVanishing.lean:265:0: 'CandidateMinorVanishing.eventually_small' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: CandidateMinorVanishing.lean:266:0: 'CandidateMinorVanishing.minors_vanish' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: CandidateMinorVanishing.lean:267:0: 'CandidateMinorVanishing.box_rows' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [9135/9146] Built CandidateOccupiedBoxRows (5.9s)
+info: CandidateOccupiedBoxRows.lean:97:0: 'CandidateOccupiedBoxRows.occupied_box_rows' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [9136/9146] Built CandidateArithmeticSize (6.4s)
+info: CandidateArithmeticSize.lean:363:0: 'CandidateArithmeticSize.coords_integer' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: CandidateArithmeticSize.lean:364:0: 'CandidateArithmeticSize.exists_arithmetic_point' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: CandidateArithmeticSize.lean:365:0: 'CandidateArithmeticSize.arithmetic_box_rows' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: CandidateArithmeticSize.lean:366:0: 'CandidateArithmeticSize.alpha_coords_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: CandidateArithmeticSize.lean:367:0: 'CandidateArithmeticSize.solution_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [9137/9146] Built CandidateArithmeticRadial (6.1s)
+info: CandidateArithmeticRadial.lean:137:0: 'CandidateArithmeticRadial.radial_size' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: CandidateArithmeticRadial.lean:138:0: 'CandidateArithmeticRadial.exists_arithmetic_point_with_radial' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+ℹ [9138/9146] Built CandidateCountingChartPoint (5.8s)
+info: CandidateCountingChartPoint.lean:55:0: 'CandidateCountingChartPoint.exists_counting_chart_point' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: CandidateCountingChartPoint.lean:56:0: 'CandidateCountingChartPoint.radial_integer_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [9139/9146] Built CandidateConstructBlock (8.6s)
+info: CandidateConstructBlock.lean:154:0: 'CandidateConstructBlock.construct_blocks' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [9140/9146] Built CandidateActualPairData (5.7s)
+info: CandidateActualPairData.lean:84:0: 'CandidateActualPairData.exists_pair_data' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [9141/9146] Built CandidateCompletedAssembly (6.3s)
+info: CandidateCompletedAssembly.lean:115:0: 'CandidateCompletedAssembly.powerSaving_of_fixedAlphaMultiplicity' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+ℹ [9142/9146] Built CandidateFixedAlphaUniqueness (10s)
+info: CandidateFixedAlphaUniqueness.lean:294:0: 'CandidateFixedAlphaUniqueness.fixed_alpha_unique' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: CandidateFixedAlphaUniqueness.lean:295:0: 'CandidateFixedAlphaUniqueness.fixedAlphaMultiplicity' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [9143/9146] Built CandidateUnconditional (5.5s)
+info: CandidateUnconditional.lean:19:0: 'CandidateFixedAlphaUniqueness.fixedAlphaMultiplicity' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: CandidateUnconditional.lean:20:0: 'CandidateUnconditional.candidatePowerSaving' depends on axioms: [propext, Classical.choice, Quot.sound]
+✔ [9144/9146] Built Solution (7.8s)
+ℹ [9145/9146] Built Verify (5.3s)
+info: Verify.lean:54:0: 'Verify.powerSaving' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Verify.lean:55:0: 'Verify.solution_powerSaving' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Verify.lean:56:0: 'Verify.phiSevenEqCyclotomicEval' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Verify.lean:57:0: 'Verify.memLargePrimes' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Verify.lean:58:0: 'Phi7PrimeSquares.large_prime_square_divisors' depends on axioms: [propext, Classical.choice, Quot.sound]
+Build completed successfully (9146 jobs).
